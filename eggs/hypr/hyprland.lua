@@ -152,6 +152,12 @@ hl.config({
     touchpad = {
       natural_scroll = true,
     },
+
+    tablet = {
+      output = "eDP-1",
+      active_area_position = { 58.5, 0 },
+      active_area_size = { 38.4, 21.6 },
+    },
   },
 })
 
