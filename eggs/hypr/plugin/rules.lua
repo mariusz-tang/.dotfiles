@@ -6,7 +6,7 @@ require("plugin.monitors")
 --<yolk> hl.window_rule({ match = { class = "^zen$" }, workspace = 2 })
 --<yolk> hl.window_rule({ match = { class = "^slack$" }, workspace = 3 })
 --<yolk> hl.window_rule({ match = { class = "^teams-for-linux$" }, workspace = 4 })
---<yolk> hl.window_rule({ match = { class = "^Spotify$" }, workspace = 6 })
+--<yolk> hl.window_rule({ match = { class = "^spotify|Spotify$" }, workspace = 6 })
 
 --<yolk> hl.workspace_rule({ workspace = "1", monitor = MONITORS.secondary })
 --<yolk> hl.workspace_rule({ workspace = "2", monitor = MONITORS.secondary })
@@ -17,7 +17,7 @@ require("plugin.monitors")
 -- {% else %}
 hl.window_rule({ match = { class = "^zen$" }, workspace = 2 })
 hl.window_rule({ match = { class = "^webcord$" }, workspace = 3 })
-hl.window_rule({ match = { class = "^Spotify$" }, workspace = 4 })
+hl.window_rule({ match = { class = "^spotify|Spotify$" }, workspace = 4 })
 hl.window_rule({ match = { class = "^steam$" }, workspace = 5 })
 
 hl.workspace_rule({ workspace = "1", monitor = MONITORS.primary })
