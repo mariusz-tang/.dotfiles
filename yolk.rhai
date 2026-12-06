@@ -34,7 +34,6 @@ export let eggs = #{
         targets: "~/.config/hypr",
         templates: [
             "hyprlock.conf",
-            "hyprpaper.conf",
             "plugin/autostarts.lua",
             "plugin/env.lua",
             "plugin/keymaps.lua",

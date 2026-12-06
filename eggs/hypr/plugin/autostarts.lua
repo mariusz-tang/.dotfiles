@@ -2,7 +2,7 @@
 
 local autostarts = {
   "wl-clip-persist --clipboard regular",
-  "hyprpaper",
+  "awww-daemon --no-cache",
   "hypridle",
   "ashell",
   "ssh-agent -D -a ${SSH_AUTH_SOCK} -t 30m",
