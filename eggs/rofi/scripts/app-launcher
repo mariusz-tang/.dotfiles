@@ -1,0 +1,3 @@
+#!/usr/bin/zsh
+
+rofi -modes drun,run -show drun -drun-match-fields name,categories,generic -sort -drun-display-format {name}

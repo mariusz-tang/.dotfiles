@@ -1,5 +1,39 @@
 #!/usr/bin/zsh
 
+
+# {% if SYSTEM.hostname == "thinkpad-mt" %}
+#<yolk> terminal='[t]erminal'
+#<yolk> browser='[b]rowser'
+#<yolk> slack='[s]lack'
+#<yolk> teams='t[e]ams'
+#<yolk> music='[m]usic'
+#<yolk> files='[f]iles'
+#<yolk> selected_option=$(rofi-menu "frequently used applications" $terminal $browser $slack $teams $music $files)
+
+#<yolk> case $selected_option in
+#<yolk> $terminal)
+#<yolk> hyprctl --batch eval "hl.config({ binds = { workspace_back_and_forth = 0 }});" \
+    #<yolk> dispatch "hl.dsp.focus({ workspace = 1 });" \
+    #<yolk> dispatch 'hl.dsp.exec_cmd("footclient tmux new-session -A -s default");' \
+    #<yolk> eval "hl.config({ binds = { workspace_back_and_forth = 1 }})"
+#<yolk> ;;
+#<yolk> $browser)
+#<yolk> zen-browser
+#<yolk> ;;
+#<yolk> $slack)
+#<yolk> slack
+#<yolk> ;;
+#<yolk> $teams)
+#<yolk> teams-for-linux
+#<yolk> ;;
+#<yolk> $music)
+#<yolk> spotify-launcher
+#<yolk> ;;
+#<yolk> $files)
+#<yolk> footclient yazi
+#<yolk> ;;
+#<yolk> esac
+# {% else %}
 terminal='[t]erminal'
 browser='[b]rowser'
 steam='[s]team'
@@ -31,3 +65,4 @@ case $selected_option in
         footclient yazi
         ;;
 esac
+# {% end %}

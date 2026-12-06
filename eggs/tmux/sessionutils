@@ -15,3 +15,9 @@ make_window() {
     command=$2
     tmux new-window -dc "#{session_path}" -n $window_name $command
 }
+
+split_window() {
+    target_window=$1
+    command=$2
+    tmux split-window -ht $target_window -c "#{session_path}" $command
+}

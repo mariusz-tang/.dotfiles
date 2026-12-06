@@ -35,6 +35,11 @@ export let eggs = #{
         templates: [
             "hyprlock.conf",
             "hyprpaper.conf",
+            "plugin/autostarts.lua",
+            "plugin/env.lua",
+            "plugin/keymaps.lua",
+            "plugin/monitors.lua",
+            "plugin/rules.lua",
         ],
     },
     nvim: #{
@@ -49,7 +54,7 @@ export let eggs = #{
             ".": "~/.config/rofi",
             scripts: "~/bin",
         },
-        templates: ["common.rasi"],
+        templates: ["common.rasi", "scripts/common-apps"],
     },
     ssh: #{
         strategy: "merge",
