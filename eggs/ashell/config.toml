@@ -45,7 +45,7 @@ battery_hide_when_full = true
 
 [workspaces]
 # {% if SYSTEM.hostname == "thinkpad-mt" %}
-#<yolk> # <yolk> workspace_names = ["", "󰈹", "", "󰊻", "󰈙", ""]
+#<yolk> workspace_names = ["", "󰈹", "", "󰊻", "󰈙", ""]
 # {% else %}
 workspace_names = ["", "󰈹", "", "", ""]
 # {% end %}
