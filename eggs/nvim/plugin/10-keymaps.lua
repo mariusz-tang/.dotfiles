@@ -21,3 +21,15 @@ vim.keymap.set(
   [[:%s/\<<C-r><C-w>\>/<C-r><C-w>/gI<Left><Left><Left>]],
   { desc = "Substitute current word" }
 )
+
+-- Restore old (pre-multicursor) Q functionality, i.e. replay last recorded macro.
+vim.keymap.set("n", "Q", function()
+  local reg = vim.fn.reg_recorded()
+  return reg == "" and "" or ("@" .. reg)
+end, { expr = true })
+vim.keymap.set("x", "Q", function()
+  if vim.fn.mode() == "V" then
+    return ":normal! @" .. vim.fn.reg_recorded() .. "<CR>"
+  end
+  return "Q"
+end, { silent = true, expr = true })
