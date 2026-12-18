@@ -5,6 +5,9 @@ theme_name=$1
 # Yolk templates.
 YOLK_THEME=${theme_name} yolk sync
 
+# Avoid a race condition with ashell at boot time.
+pgrep -x ashell >/dev/null || setsid -f ashell >/dev/null 2>&1
+
 # Background. awww-daemon is started alongside darkman at login, so wait up to 5s for it.
 for _ in {1..50}; do
     awww query &>/dev/null && break
