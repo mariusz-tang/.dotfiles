@@ -24,3 +24,10 @@ hl.on("hyprland.start", function()
     hl.exec_cmd(command)
   end
 end)
+
+-- awww-daemon runs with --no-cache, so a monitor that is connected or re-enabled comes up with
+-- no wallpaper: set the current theme's one again. The sleep gives awww-daemon time to see the
+-- new output first.
+hl.on("monitor.added", function()
+  hl.exec_cmd("sleep 1; awww img --transition-type none ~/pictures/backgrounds/$(darkman get)")
+end)
